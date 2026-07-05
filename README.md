@@ -38,6 +38,7 @@ Curated list of Testnet faucets for Ropsten, Goerli, Kovan, Polygon/Mumbai, Fant
 - [Blast](#blast)
 - [BeraChain](#berachain)
 - [Plasma](#plasma)
+- [GridMind](#gridmind)
 
 ## Etherspot
 
@@ -326,6 +327,12 @@ https://artio.faucet.berachain.com/
 
 ## Plasma
 https://www.gas.zip/faucet/plasma
+
+## GridMind
+
+### GridMind Testnet
+
+https://testnet-faucet.grid-mind.com/
 
 
 
