@@ -212,7 +212,9 @@ https://faucet.quicknode.com/solana/testnet
 
 https://faucet.quicknode.com/solana/devnet
 
-https://solfaucet.com/
+https://faucet.solana.com/
+
+https://solstack.xyz/tools/solana-devnet-faucet
 
 ## Ripple
 
