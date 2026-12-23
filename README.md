@@ -56,7 +56,7 @@ Faucet drips on the Ethereum testnets (Rinkeby, Ropsten, Kovan, Görlil, Optimis
 
 https://faucet.paradigm.xyz/
 
-Multi-chain no-signup faucet for Ethereum Sepolia, Ethereum Hoodi, Base Sepolia, Arbitrum Sepolia, Optimism Sepolia, Polygon Amoy, and BSC Testnet (plus optional bulk delivery up to 1,000 wallets):
+Multi-chain no-signup faucet for Ethereum Sepolia, Ethereum Hoodi, Base Sepolia, Arbitrum Sepolia, Optimism Sepolia, Polygon Amoy, BSC Testnet, Robinhood Testnet, and Solana Devnet (plus optional bulk delivery up to 1,000 wallets):
 
 https://faucets.dev/
 
@@ -227,6 +227,8 @@ https://faucet.quicknode.com/solana/devnet
 
 https://solfaucet.com/
 
+https://faucets.dev/faucet/solana-devnet
+
 ## Ripple
 
 ### Ripple DevNet/Testnet
@@ -258,6 +260,10 @@ https://wallet.testnet.near.org/
 https://jelilat.github.io/near-faucet/
 
 ## Arbitrum
+
+### Arbitrum Sepolia
+
+https://faucets.dev/faucet/arbitrum-sepolia
 
 ### Arbitrum Rinkeby
 
